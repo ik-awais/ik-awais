@@ -168,7 +168,7 @@ The projects below represent my own work across AI applications, automation, sof
 
 ## <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="25" alt="GitHub stats icon" /> GitHub Stats
 
-<div align="center">
+<div align="center"> 
 
 <img height="165" src="https://github-readme-stats-two-jade-68.vercel.app/api?username=ik-awais&show_icons=true&theme=dark&hide_border=true&bg_color=061A14&title_color=38BDF8&icon_color=7DD3FC&text_color=F8FAFC&rank_icon=github&card_width=480" alt="GitHub statistics" />
 <img height="165" src="https://github-readme-stats-two-jade-68.vercel.app/api/top-langs/?username=ik-awais&layout=compact&theme=dark&hide_border=true&bg_color=061A14&title_color=38BDF8&text_color=F8FAFC&langs_count=8&card_width=400" alt="Most used languages" />
