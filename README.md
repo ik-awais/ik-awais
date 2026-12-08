@@ -110,7 +110,7 @@ portfolio:  https://ik-awais.github.io
   </tr>
   <tr>
     <td width="50%" align="center" valign="top"><img src="./assets/stack-languages.svg" width="100%" alt="Languages: Python, C++, C, Ruby, Bash, Dart, TypeScript, JavaScript, HTML, CSS" /></td>
-    <td width="50%" align="center" valign="top"><img src="./assets/stack-tools.svg" width="100%" alt="DevOps, Tools and IDEs: Docker, Linux, Git, GitHub, AWS, GitHub Actions, Selenium, VS Code, VS Community, Google Colab, Jupyter, Asana, ClickUp, Slack" /></td>
+    <td width="50%" align="center" valign="top"><img src="./assets/stack-tools.svg" width="100%" alt="DevOps, Tools and IDEs: Docker, Kubernetes, Linux, Git, GitHub, AWS, GitHub Actions, Selenium, VS Code, VS Community, Colab, Jupyter, Asana, ClickUp, Slack" /></td>
   </tr>
 </table>
 
@@ -150,9 +150,12 @@ The projects below represent my own work across AI applications, automation, sof
 <a id="github-stats"></a>
 <img src="./assets/section-stats.svg" width="100%" alt="GitHub Stats" />
 
-<img height="170" width="430" src="https://github-readme-stats-two-jade-68.vercel.app/api?username=ik-awais&show_icons=true&theme=dark&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=2DD4BF&text_color=E2E8F0&rank_icon=github&card_width=430" alt="GitHub statistics" />
-<img height="170" width="430" src="https://github-readme-stats-two-jade-68.vercel.app/api/top-langs/?username=ik-awais&layout=compact&theme=dark&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0&langs_count=8&card_width=430" alt="Most used languages" />
-<br />
+<table width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top"><img src="https://github-readme-stats-two-jade-68.vercel.app/api?username=ik-awais&show_icons=true&theme=dark&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=2DD4BF&text_color=E2E8F0&rank_icon=github&card_width=430&custom_title=Stats" width="100%" alt="GitHub stats" /></td>
+    <td width="50%" align="center" valign="top"><img src="https://github-readme-stats-two-jade-68.vercel.app/api/top-langs/?username=ik-awais&layout=compact&theme=dark&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0&langs_count=8&card_width=430" width="100%" alt="Most used languages" /></td>
+  </tr>
+</table>
 <img src="https://streak-stats.demolab.com/?user=ik-awais&theme=dark&hide_border=true&background=0F172A&stroke=1E293B&ring=38BDF8&fire=2DD4BF&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8&v=1" width="868" alt="GitHub contribution streak" />
 
 <a id="language-stats"></a>
