@@ -1,43 +1,31 @@
 <div align="center">
-
 <img src="./assets/terminal-header.svg" width="100%" alt="Muhammad Awais | Operations Executive" />
-
-<br />
-
 <a href="#about">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Ubuntu+Mono&weight=700&size=18&duration=2800&pause=900&color=8AE234&center=true&vCenter=true&width=760&height=36&lines=Operations+Executive+%40+AI+GenMat;AI-enabled+Operations+%26+Technology;Ex-Managing+Director+%40+AI+GenMat;BS+Software+Engineering+%40+FAST-NUCES+Islamabad" />
-<source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Ubuntu+Mono&weight=700&size=18&duration=2800&pause=900&color=0B7A1E&center=true&vCenter=true&width=760&height=36&lines=Operations+Executive+%40+AI+GenMat;AI-enabled+Operations+%26+Technology;Ex-Managing+Director+%40+AI+GenMat;BS+Software+Engineering+%40+FAST-NUCES+Islamabad" />
-<img src="https://readme-typing-svg.demolab.com?font=Ubuntu+Mono&weight=700&size=18&duration=2800&pause=900&color=8AE234&center=true&vCenter=true&width=760&height=36&lines=Operations+Executive+%40+AI+GenMat;AI-enabled+Operations+%26+Technology;Ex-Managing+Director+%40+AI+GenMat;BS+Software+Engineering+%40+FAST-NUCES+Islamabad" alt="Professional and academic roles" />
+<source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Ubuntu+Mono&weight=700&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=36&lines=Operations+Executive+%40+AI+GenMat;AI-enabled+Operations+%26+Technology;Ex-Managing+Director+%40+AI+GenMat;BS+Software+Engineering+%40+FAST-NUCES+Islamabad" />
+<source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Ubuntu+Mono&weight=700&size=18&duration=2800&pause=900&color=0369A1&center=true&vCenter=true&width=760&height=36&lines=Operations+Executive+%40+AI+GenMat;AI-enabled+Operations+%26+Technology;Ex-Managing+Director+%40+AI+GenMat;BS+Software+Engineering+%40+FAST-NUCES+Islamabad" />
+<img src="https://readme-typing-svg.demolab.com?font=Ubuntu+Mono&weight=700&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=36&lines=Operations+Executive+%40+AI+GenMat;AI-enabled+Operations+%26+Technology;Ex-Managing+Director+%40+AI+GenMat;BS+Software+Engineering+%40+FAST-NUCES+Islamabad" alt="Professional and academic roles" />
 </picture>
 </a>
-
 <a href="#focus-areas">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Ubuntu+Mono&weight=400&size=16&duration=3200&pause=1200&color=DCE8D9&center=true&vCenter=true&width=760&height=32&lines=Implementing+AI+to+make+operations+smoother+and+more+reliable;Workflow+Improvement+%7C+Process+Automation+%7C+Systems;Agentic+AI+%7C+LLM+Applications+%7C+RAG;Operations+Management+%7C+Technology+Implementation" />
-<source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Ubuntu+Mono&weight=400&size=16&duration=3200&pause=1200&color=2F5D36&center=true&vCenter=true&width=760&height=32&lines=Implementing+AI+to+make+operations+smoother+and+more+reliable;Workflow+Improvement+%7C+Process+Automation+%7C+Systems;Agentic+AI+%7C+LLM+Applications+%7C+RAG;Operations+Management+%7C+Technology+Implementation" />
-<img src="https://readme-typing-svg.demolab.com?font=Ubuntu+Mono&weight=400&size=16&duration=3200&pause=1200&color=DCE8D9&center=true&vCenter=true&width=760&height=32&lines=Implementing+AI+to+make+operations+smoother+and+more+reliable;Workflow+Improvement+%7C+Process+Automation+%7C+Systems;Agentic+AI+%7C+LLM+Applications+%7C+RAG;Operations+Management+%7C+Technology+Implementation" alt="Areas of focus" />
+<source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Ubuntu+Mono&weight=400&size=16&duration=3200&pause=1200&color=CBD5E1&center=true&vCenter=true&width=760&height=32&lines=Implementing+AI+to+make+operations+smoother+and+more+reliable;Workflow+Improvement+%7C+Process+Automation+%7C+Systems;Agentic+AI+%7C+LLM+Applications+%7C+RAG;Operations+Management+%7C+Technology+Implementation" />
+<source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Ubuntu+Mono&weight=400&size=16&duration=3200&pause=1200&color=334155&center=true&vCenter=true&width=760&height=32&lines=Implementing+AI+to+make+operations+smoother+and+more+reliable;Workflow+Improvement+%7C+Process+Automation+%7C+Systems;Agentic+AI+%7C+LLM+Applications+%7C+RAG;Operations+Management+%7C+Technology+Implementation" />
+<img src="https://readme-typing-svg.demolab.com?font=Ubuntu+Mono&weight=400&size=16&duration=3200&pause=1200&color=CBD5E1&center=true&vCenter=true&width=760&height=32&lines=Implementing+AI+to+make+operations+smoother+and+more+reliable;Workflow+Improvement+%7C+Process+Automation+%7C+Systems;Agentic+AI+%7C+LLM+Applications+%7C+RAG;Operations+Management+%7C+Technology+Implementation" alt="Areas of focus" />
 </picture>
 </a>
-
 <br />
-
-<a href="https://www.linkedin.com/in/muhammad-awais-ai-engineer/"><img src="https://img.shields.io/badge/LinkedIn-0A1F10?style=for-the-badge&logo=linkedin&logoColor=8AE234" alt="LinkedIn" /></a>
-<a href="https://ik-awais.github.io"><img src="https://img.shields.io/badge/Portfolio-0A1F10?style=for-the-badge&logo=githubpages&logoColor=8AE234" alt="Portfolio" /></a>
-<a href="https://www.upwork.com/freelancers/~018a2d0e2f88ac4838"><img src="https://img.shields.io/badge/Upwork-0A1F10?style=for-the-badge&logo=upwork&logoColor=8AE234" alt="Upwork" /></a>
-<a href="mailto:mawaisqq@gmail.com"><img src="https://img.shields.io/badge/Gmail-0A1F10?style=for-the-badge&logo=gmail&logoColor=8AE234" alt="Gmail" /></a>
-<a href="mailto:m.awais@aigenmat.com"><img src="https://img.shields.io/badge/Work_Mail-0A1F10?style=for-the-badge&logo=maildotru&logoColor=8AE234" alt="Work Mail" /></a>
-<a href="https://instagram.com/ik_.awais"><img src="https://img.shields.io/badge/Instagram-0A1F10?style=for-the-badge&logo=instagram&logoColor=8AE234" alt="Instagram" /></a>
-
-<br /><br />
-
-<img src="https://komarev.com/ghpvc/?username=ik-awais&style=flat-square&color=8AE234&labelColor=0A1F10&label=Profile+Views&abbreviated=true" alt="Profile Views" />
-
-<br /><br />
-
+<a href="https://www.linkedin.com/in/muhammad-awais-ai-engineer/"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
+<a href="https://ik-awais.github.io"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=githubpages&logoColor=38BDF8" alt="Portfolio" /></a>
+<a href="https://www.upwork.com/freelancers/~018a2d0e2f88ac4838"><img src="https://img.shields.io/badge/Upwork-0F172A?style=for-the-badge&logo=upwork&logoColor=38BDF8" alt="Upwork" /></a>
+<a href="mailto:mawaisqq@gmail.com"><img src="https://img.shields.io/badge/Gmail-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Gmail" /></a>
+<a href="mailto:m.awais@aigenmat.com"><img src="https://img.shields.io/badge/Work_Mail-0F172A?style=for-the-badge&logo=maildotru&logoColor=38BDF8" alt="Work Mail" /></a>
+<a href="https://instagram.com/ik_.awais"><img src="https://img.shields.io/badge/Instagram-0F172A?style=for-the-badge&logo=instagram&logoColor=38BDF8" alt="Instagram" /></a>
+<br />
+<img src="https://komarev.com/ghpvc/?username=ik-awais&style=flat-square&color=38BDF8&labelColor=0F172A&label=Profile+Views&abbreviated=true" alt="Profile Views" />
+<br />
 <i>"The measure of intelligence is the ability to change."</i><br />
 <sub>Albert Einstein</sub>
-
 <br />
 
 <a id="about"></a>
@@ -117,12 +105,12 @@ portfolio:  https://ik-awais.github.io
 
 <table width="100%">
   <tr>
-    <td width="50%" align="center" valign="top"><img src="./assets/stack-ai.svg" width="100%" alt="AI, ML and LLM: PyTorch, TensorFlow, OpenCV, scikit-learn, NumPy, Pandas, Matplotlib, Jupyter, Hugging Face, LlamaIndex, ChromaDB, Gemini, NVIDIA NIM, Claude, Meta Llama" /></td>
-    <td width="50%" align="center" valign="top"><img src="./assets/stack-fullstack.svg" width="100%" alt="Full-Stack Development: FastAPI, Flask, PostgreSQL, SQLite, MongoDB, MySQL, Firebase, Flutter, React, Next.js, Vite, Three.js, Hugo, Gradio" /></td>
+    <td width="50%" align="center" valign="top"><img src="./assets/stack-ai.svg" width="100%" alt="AI, ML and LLM: PyTorch, TensorFlow, OpenCV, scikit-learn, NumPy, Pandas, Matplotlib, LangChain, Hugging Face, LlamaIndex, ChromaDB, Gemini, NVIDIA NIM, Claude, Meta Llama" /></td>
+    <td width="50%" align="center" valign="top"><img src="./assets/stack-fullstack.svg" width="100%" alt="Full-Stack Development: FastAPI, Flask, PostgreSQL, SQLite, MongoDB, MySQL, Firebase, Flutter, React, Next.js, Vite, Three.js, Hugo, Gradio, Streamlit" /></td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top"><img src="./assets/stack-languages.svg" width="100%" alt="Languages: Python, C++, C, Bash, Dart, TypeScript, JavaScript, HTML, CSS" /></td>
-    <td width="50%" align="center" valign="top"><img src="./assets/stack-tools.svg" width="100%" alt="DevOps, Tools and Collaboration: Docker, Linux, Git, AWS, GitHub Actions, Selenium, Asana, ClickUp, Slack" /></td>
+    <td width="50%" align="center" valign="top"><img src="./assets/stack-languages.svg" width="100%" alt="Languages: Python, C++, C, Ruby, Bash, Dart, TypeScript, JavaScript, HTML, CSS" /></td>
+    <td width="50%" align="center" valign="top"><img src="./assets/stack-tools.svg" width="100%" alt="DevOps, Tools and IDEs: Docker, Linux, Git, GitHub, AWS, GitHub Actions, Selenium, VS Code, VS Community, Google Colab, Jupyter, Asana, ClickUp, Slack" /></td>
   </tr>
 </table>
 
@@ -162,28 +150,24 @@ The projects below represent my own work across AI applications, automation, sof
 <a id="github-stats"></a>
 <img src="./assets/section-stats.svg" width="100%" alt="GitHub Stats" />
 
-<img height="165" width="430" src="https://github-readme-stats-two-jade-68.vercel.app/api?username=ik-awais&show_icons=true&theme=dark&hide_border=true&bg_color=030703&title_color=8AE234&icon_color=8AE234&text_color=C8F5C3&rank_icon=github&card_width=430" alt="GitHub statistics" />
-<img height="165" width="430" src="https://github-readme-stats-two-jade-68.vercel.app/api/top-langs/?username=ik-awais&layout=compact&theme=dark&hide_border=true&bg_color=030703&title_color=8AE234&text_color=C8F5C3&langs_count=8&card_width=430" alt="Most used languages" />
-
-<br /><br />
-
-<img src="https://streak-stats.demolab.com/?user=ik-awais&theme=dark&hide_border=true&background=030703&stroke=3A493B&ring=8AE234&fire=8AE234&currStreakLabel=8AE234&sideLabels=E9FFE6&dates=A5E3A0&v=1" width="430" alt="GitHub contribution streak" />
-
-<br /><br />
+<img height="170" width="430" src="https://github-readme-stats-two-jade-68.vercel.app/api?username=ik-awais&show_icons=true&theme=dark&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=2DD4BF&text_color=E2E8F0&rank_icon=github&card_width=430" alt="GitHub statistics" />
+<img height="170" width="430" src="https://github-readme-stats-two-jade-68.vercel.app/api/top-langs/?username=ik-awais&layout=compact&theme=dark&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0&langs_count=8&card_width=430" alt="Most used languages" />
+<br />
+<img src="https://streak-stats.demolab.com/?user=ik-awais&theme=dark&hide_border=true&background=0F172A&stroke=1E293B&ring=38BDF8&fire=2DD4BF&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8&v=1" width="868" alt="GitHub contribution streak" />
 
 <a id="language-stats"></a>
 <img src="./assets/section-languages.svg" width="100%" alt="Language Stats" />
 
 <!-- Live synced Duolingo statistics -->
-<img src="https://duolingo-stats-card.vercel.app/api?username=IK-AWAIS&theme=dark" alt="Duolingo statistics for Muhammad Awais" />
+<img src="https://duolingo-stats-card.vercel.app/api?username=IK-AWAIS&theme=dark" width="868" alt="Duolingo statistics for Muhammad Awais" />
 
-<br /><br />
+<br />
 
-<img src="https://img.shields.io/badge/Duolingo%20English%20Test-130%20%2F%20130%20(Max%20Score)-0A1F10?style=for-the-badge&logo=duolingo&logoColor=8AE234" alt="Duolingo English Test 130 out of 130" />
-<img src="https://img.shields.io/badge/Language-English-0A1F10?style=for-the-badge&logo=duolingo&logoColor=8AE234" alt="Language English" />
-<img src="https://img.shields.io/badge/Status-Live%20Synced-0A1F10?style=for-the-badge&logo=duolingo&logoColor=8AE234" alt="Status Live Synced" />
+<img src="https://img.shields.io/badge/Duolingo%20English%20Test-130%20%2F%20130%20(Max%20Score)-0F172A?style=for-the-badge&logo=duolingo&logoColor=38BDF8" alt="Duolingo English Test 130 out of 130" />
+<img src="https://img.shields.io/badge/Language-English-0F172A?style=for-the-badge&logo=duolingo&logoColor=38BDF8" alt="Language English" />
+<img src="https://img.shields.io/badge/Status-Live%20Synced-0F172A?style=for-the-badge&logo=duolingo&logoColor=38BDF8" alt="Status Live Synced" />
 
-<br /><br />
+<br />
 
 <a id="contribution-graph"></a>
 <img src="./assets/section-activity.svg" width="100%" alt="Contribution Graph" />
@@ -194,11 +178,11 @@ The projects below represent my own work across AI applications, automation, sof
   <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/ik-awais/ik-awais/output/github-contribution-grid-snake-dark.svg" width="96%" />
 </picture>
 
-<br /><br />
+<br />
 
-<a href="https://ik-awais.github.io"><img src="https://img.shields.io/badge/Portfolio-ik--awais.github.io-0A1F10?style=flat-square&logo=githubpages&logoColor=8AE234" alt="Portfolio" /></a>
-<a href="mailto:m.awais@aigenmat.com"><img src="https://img.shields.io/badge/Work_Email-m.awais%40aigenmat.com-0A1F10?style=flat-square&logo=gmail&logoColor=8AE234" alt="Work Email" /></a>
+<a href="https://ik-awais.github.io"><img src="https://img.shields.io/badge/Portfolio-ik--awais.github.io-0F172A?style=flat-square&logo=githubpages&logoColor=38BDF8" alt="Portfolio" /></a>
+<a href="mailto:m.awais@aigenmat.com"><img src="https://img.shields.io/badge/Work_Email-m.awais%40aigenmat.com-0F172A?style=flat-square&logo=gmail&logoColor=38BDF8" alt="Work Email" /></a>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:006B3C,50:01411C,100:030703&height=130&section=footer&text=Making%20Operations%20Smarter%20with%20Technology&fontSize=20&fontColor=8AE234&fontAlignY=65&animation=fadeIn" width="100%" alt="Footer banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0369A1,100:0F172A&height=130&section=footer&text=Making%20Operations%20Smarter%20with%20Technology&fontSize=20&fontColor=38BDF8&fontAlignY=65&animation=fadeIn" width="100%" alt="Footer banner" />
