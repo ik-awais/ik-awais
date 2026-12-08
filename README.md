@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./assets/terminal-header.svg" width="100%" alt="Muhammad Awais | Operations Manager" />
+<img src="./assets/terminal-header.svg" width="100%" alt="Muhammad Awais | Operations Executive" />
 
-<br />
+<br /> 
 
-<a href="#about"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=36&lines=Operations+Manager+%40+AI+GenMat;AI-enabled+Operations+%26+Technology;Ex-Managing+Director+%40+AI+GenMat;BS+Software+Engineering+%40+FAST-NUCES+Islamabad" alt="Professional and academic roles" /></a>
+<a href="#about"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=36&lines=Operations+Executive+%40+AI+GenMat;AI-enabled+Operations+%26+Technology;Ex-Managing+Director+%40+AI+GenMat;BS+Software+Engineering+%40+FAST-NUCES+Islamabad" alt="Professional and academic roles" /></a>
 <a href="#focus"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=13&duration=3200&pause=1200&color=7DD3FC&center=true&vCenter=true&width=760&height=30&lines=Implementing+AI+to+make+operations+smoother+and+more+reliable;Workflow+Improvement+%7C+Process+Automation+%7C+Systems;Agentic+AI+%7C+LLM+Applications+%7C+RAG;Operations+Management+%7C+Technology+Implementation" alt="Areas of focus" /></a>
 
 <br />
@@ -28,13 +28,13 @@
 
 ## <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="25" alt="About icon" /> About
 
-I am an Operations Manager at **[AI GenMat](https://aigenmat.com)**, working at the intersection of operations and technology. My work focuses on improving workflows, strengthening processes, and implementing practical AI-enabled solutions that make day-to-day operations smoother, more stable, and easier to scale.
+I am an Operations Executive at **[AI GenMat](https://aigenmat.com)**, working at the intersection of operations and technology. My work focuses on improving workflows, strengthening processes, and implementing practical AI-enabled solutions that make day-to-day operations smoother, more stable, and easier to scale.
 
 Alongside my professional work, I am pursuing a **BS in Software Engineering at FAST-NUCES Islamabad**. My academic journey began with BS Artificial Intelligence at FAST-NUCES Peshawar. My professional journey at AI GenMat has included HR operations, company leadership, and operations management.
 
 ```yaml
 name:         Muhammad Awais
-role:         Operations Manager
+role:         Operations Executive
 organization: AI GenMat
 positioning:  Operations Management | AI Implementation | Technology
 location:     Islamabad, Pakistan
@@ -44,7 +44,7 @@ education:
   - BS Artificial Intelligence, FAST-NUCES Peshawar (2025 - 2026)
 
 experience:
-  - Operations Manager, AI GenMat (Jan 2027)
+  - Operations Executive, AI GenMat (Dec 2026 - Present)
   - Operations Associate, AI GenMat (Sep 2026 - Dec 2026)
   - Managing Director, AI GenMat (Feb 2026 - Sep 2026)
   - HR Operations Assistant, AI GenMat (Feb 2025 - Feb 2026)
@@ -92,7 +92,7 @@ portfolio:  https://ik-awais.github.io
 
 ### AI, Machine Learning and Data
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,scikitlearn&theme=dark" height="48" alt="Python, PyTorch, TensorFlow, OpenCV and scikit-learn" />
+<img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,opencv,sklearn&theme=dark" height="48" alt="Python, PyTorch, TensorFlow, OpenCV and scikit-learn" />
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="42" height="42" alt="NumPy" title="NumPy" />
 &nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="42" height="42" alt="Pandas" title="Pandas" />
@@ -103,7 +103,8 @@ portfolio:  https://ik-awais.github.io
 
 ### LLM, RAG and AI Platforms
 
-<img src="https://skillicons.dev/icons?i=huggingface,postgres&theme=dark" height="48" alt="Hugging Face and PostgreSQL" />
+<img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="42" height="42" alt="Hugging Face" title="Hugging Face" />
+&nbsp;<img src="https://skillicons.dev/icons?i=postgres&theme=dark" height="48" alt="PostgreSQL" />
 &nbsp;<img src="https://registry.npmmirror.com/@lobehub/icons-static-png/latest/files/dark/llamaindex.png" width="42" height="42" alt="LlamaIndex" title="LlamaIndex" />
 &nbsp;<img src="https://avatars.githubusercontent.com/u/107524900?s=200&v=4" width="42" height="42" alt="ChromaDB" title="ChromaDB" />
 &nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="42" height="42" alt="SQLite" title="SQLite" />
@@ -120,9 +121,9 @@ portfolio:  https://ik-awais.github.io
 
 <br /><br />
 
-### Frontend and Visualization
+### App Development, Frontend and Visualization
 
-<img src="https://skillicons.dev/icons?i=nextjs,typescript,javascript,html,css,threejs&theme=dark" height="48" alt="Next.js, TypeScript, JavaScript, HTML, CSS and Three.js" />
+<img src="https://skillicons.dev/icons?i=flutter,dart,react,nextjs,ts,js,vite,html,css,threejs&theme=dark&perline=5" height="104" alt="Flutter, Dart, React, Next.js, TypeScript, JavaScript, Vite, HTML, CSS and Three.js" />
 
 <img src="https://cdn.simpleicons.org/hugo/ffffff" width="42" height="42" alt="Hugo" title="Hugo" />
 &nbsp;<img src="https://registry.npmmirror.com/@lobehub/icons-static-png/latest/files/dark/gradio.png" width="42" height="42" alt="Gradio" title="Gradio" />
@@ -137,7 +138,7 @@ portfolio:  https://ik-awais.github.io
 
 ### Languages
 
-<img src="https://skillicons.dev/icons?i=python,cpp,c,bash,typescript,javascript&theme=dark" height="48" alt="Python, C++, C, Bash, TypeScript and JavaScript" />
+<img src="https://skillicons.dev/icons?i=py,cpp,c,bash,ts,js&theme=dark" height="48" alt="Python, C++, C, Bash, TypeScript and JavaScript" />
 
 <br /><br />
 
@@ -163,12 +164,12 @@ The projects below represent my own work across AI applications, automation, sof
 | **[Octagon](https://github.com/ik-awais/Octagon)** | Collaborative learning space built around team sprints, pull requests, code reviews, and practical software development workflows. | `C++` `Git` `Collaboration` |
 | **[Projects Monorepo](https://github.com/ik-awais/Projects)** | Collection of engineering work covering compiler construction, game development, AI/ML systems, and systems-level programming in C++ and Python. | `C++` `Python` `Compilers` `Systems` |
 | **[Python Projects](https://github.com/ik-awais/Python_Projects)** | Collection of Python projects spanning automation, data science, machine learning, computer vision, NLP, LLMs, RAG, and agentic workflows. | `Python` `AI/ML` `Automation` |
-|
+
 **Browse all public repositories:** [github.com/ik-awais?tab=repositories](https://github.com/ik-awais?tab=repositories)
 
 ## <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="25" alt="GitHub stats icon" /> GitHub Stats
 
-<div align="center">
+<div align="center"> 
 
 <img height="165" src="https://github-readme-stats-two-jade-68.vercel.app/api?username=ik-awais&show_icons=true&theme=dark&hide_border=true&bg_color=061A14&title_color=38BDF8&icon_color=7DD3FC&text_color=F8FAFC&rank_icon=github&card_width=480" alt="GitHub statistics" />
 <img height="165" src="https://github-readme-stats-two-jade-68.vercel.app/api/top-langs/?username=ik-awais&layout=compact&theme=dark&hide_border=true&bg_color=061A14&title_color=38BDF8&text_color=F8FAFC&langs_count=8&card_width=400" alt="Most used languages" />
