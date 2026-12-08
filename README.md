@@ -139,12 +139,6 @@ The projects below represent my own work across AI applications, automation, sof
 | **[Projects Monorepo](https://github.com/ik-awais/Projects)** | Collection of engineering work covering compiler construction, game development, AI/ML systems, and systems-level programming in C++ and Python. | `C++` `Python` `Compilers` `Systems` |
 | **[Python Projects](https://github.com/ik-awais/Python_Projects)** | Collection of Python projects spanning automation, data science, machine learning, computer vision, NLP, LLMs, RAG, and agentic workflows. | `Python` `AI/ML` `Automation` |
 
-<sub>More: <a href="https://github.com/ik-awais/University-Assignments">University Assignments</a> | <a href="https://github.com/ik-awais/Leetcode">LeetCode</a> | <a href="https://github.com/ik-awais/C_Cpp_Practice">C and C++ Practice</a> | <a href="https://github.com/ik-awais/MD-Evaluation-AI-GenMat">AI GenMat Technical Evaluation</a> | <a href="https://github.com/ik-awais/ik-awais.github.io">Portfolio Source</a></sub>
-
-<br />
-
-**Browse all public repositories:** [github.com/ik-awais?tab=repositories](https://github.com/ik-awais?tab=repositories)
-
 <br />
 
 <a id="github-stats"></a>
