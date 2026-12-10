@@ -2,7 +2,7 @@
 <img src="./assets/terminal-header.svg" width="100%" alt="Muhammad Awais | Operations Executive" />
 <a href="#about">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Ubuntu+Mono&weight=700&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=36&lines=Operations+Executive+%40+AI+GenMat;AI-enabled+Operations+%26+Technology;Ex-Managing+Director+%40+AI+GenMat;BS+Software+Engineering+%40+FAST-NUCES+Islamabad" />
+<source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Ubuntu+Mono&weight=700&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=36&lines=Operations+Executive+%40+AI+GenMat;AI-enabled+Operations+%26+Technology;Ex-Managing+Director+%40+AI+GenMat;BS+Software+Engineering+%40+FAST-NUCES+Islamabad" /> 
 <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Ubuntu+Mono&weight=700&size=18&duration=2800&pause=900&color=0369A1&center=true&vCenter=true&width=760&height=36&lines=Operations+Executive+%40+AI+GenMat;AI-enabled+Operations+%26+Technology;Ex-Managing+Director+%40+AI+GenMat;BS+Software+Engineering+%40+FAST-NUCES+Islamabad" />
 <img src="https://readme-typing-svg.demolab.com?font=Ubuntu+Mono&weight=700&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=36&lines=Operations+Executive+%40+AI+GenMat;AI-enabled+Operations+%26+Technology;Ex-Managing+Director+%40+AI+GenMat;BS+Software+Engineering+%40+FAST-NUCES+Islamabad" alt="Professional and academic roles" />
 </picture>
