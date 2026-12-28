@@ -25,7 +25,7 @@
 <img src="https://komarev.com/ghpvc/?username=ik-awais&style=flat-square&color=38BDF8&labelColor=0F172A&label=Profile+Views&abbreviated=true" alt="Profile Views" />
 <br />
 <i>"The measure of intelligence is the ability to change."</i><br />
-<sub>Albert Einstein</sub>
+<sub>Albert Einstein</sub>`
 <br />
 
 <a id="about"></a>
@@ -35,7 +35,7 @@
 
 I am an Operations Executive at **[AI GenMat](https://aigenmat.com)**, working at the intersection of operations and technology. My work focuses on improving workflows, strengthening processes, and implementing practical AI-enabled solutions that make day-to-day operations smoother, more stable, and easier to scale.
 
-Alongside my professional work, I am pursuing a **BS in Software Engineering at FAST-NUCES Islamabad**. My academic journey began with BS Artificial Intelligence at FAST-NUCES Peshawar. My professional journey at AI GenMat has included HR operations, company leadership, and operations management.
+Alongside my professional work, I am pursuing a **BS in Software Engineering at FAST-NUCES Islamabad**. My academic journey began with BS Artificial Intelligence at FAST-NUCES Peshawar. My professional journey at AI GenMat has included HR operations and operations management.
 
 ```yaml
 name:         Muhammad Awais
@@ -50,8 +50,7 @@ education:
 
 experience:
   - Operations Executive, AI GenMat (Dec 2026 - Present)
-  - Operations Associate, AI GenMat (Sep 2026 - Dec 2026)
-  - Managing Director, AI GenMat (Feb 2026 - Sep 2026)
+  - Operations Associate, AI GenMat (Feb 2026 - Dec 2026)
   - HR Operations Assistant, AI GenMat (Feb 2025 - Feb 2026)
 
 focus:
